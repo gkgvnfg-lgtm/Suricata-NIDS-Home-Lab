@@ -1,0 +1,6 @@
+12/29/2026-11:38:32.757163  [**] [1:2027397:1] ET INFO Spotify P2P Client [**] [Classification: Not Suspicious Traffic] [Priority: 3] {UDP} 192.168.56.1:57621 -> 192.168.56.255:57621
+12/29/2026-11:38:41.623124  [**] [1:2200075:2] SURICATA IPv4 unknown code [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {ICMP} 192.168.56.1 -> 192.168.56.101
+12/29/2026-11:38:41.753138  [**] [1:2200138:1] SURICATA TCP wscale over maximum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 192.168.56.1:54321 -> 192.168.56.101:80
+12/29/2026-11:38:42.892078  [**] [1:2200138:1] SURICATA TCP wscale over maximum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 192.168.56.1:54322 -> 192.168.56.101:22
+12/29/2026-11:38:56.164825  [**] [1:2200075:2] SURICATA IPv4 unknown code [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {ICMP} 192.168.56.1 -> 192.168.56.101
+12/29/2026-11:38:57.114669  [**] [1:2200075:2] SURICATA IPv4 unknown code [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {ICMP} 192.168.56.1 -> 192.168.56.101
